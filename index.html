@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo de Adivinhação</title>
+    
+    <script src="/contents/javaScript/script.js"></script>
+    <link rel="stylesheet" href="/contents/css/style.css">
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Jogo de Adivinhação</h1>
+        <p>O jogo vai gerar um numero de 1 a 100, seu objetivo e acertar qual numero foi gerado<br>
+            voce tera 3 chances para tentar acertar </p>
+
+    </header>
+    <main>
+        
+        <p id="TentativasRestantes"></p>
+        
+        <p id="lastNumber"></p>
+        
+        <input id="palpite" type="text" placeholder="Digite o numero"/>
+        <br>
+        <button id="chute" onclick="valor()">Chutar</button>
+
+        <p id="dicas" ></p>
+        <p id="final"></p>
+        
+    </main>
+
+</body>
+
+</html>
